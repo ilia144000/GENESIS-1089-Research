@@ -36,6 +36,13 @@ Planned benchmark measurements include:
 
 Comparisons will use matched hardware, inputs, software settings, and numerical accuracy requirements. Experimental results will be distinguished from hardware-validated measurements.
 
+## Public documentation
+
+- [Benchmark summary](BENCHMARKS.md)
+- [Research overview](RESEARCH.md)
+- [Research roadmap](ROADMAP.md)
+- [GPU infrastructure requirements](GPU_REQUIREMENTS.md)
+
 ## Collaboration
 
 RANNTA welcomes research infrastructure support, technical evaluation, and collaboration with high-performance computing providers. Supporting organizations may be acknowledged in public research reports.
