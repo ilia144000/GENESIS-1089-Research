@@ -39,7 +39,15 @@ The Full-mode experiment compared selected configurations with different memory-
 
 ## RandomX — GPU
 
-Offline CUDA performance research is in progress. A comparative GPU throughput improvement has not yet been established.
+Offline CUDA arithmetic research on NVIDIA Tesla T4 recorded the following internal hardware measurements (CUDA 13.0, December 2026).
+
+| Workload | Recorded throughput vs reference |
+| --- | ---: |
+| Isolated FP64 multiplication | +14.02% |
+| Synthetic mixed FP64 arithmetic | -2.33% |
+| Mixed arithmetic vs alternate native-multiply variant | +99.53% |
+
+The isolated operation improved in all nine paired timing comparisons. Both experiments returned zero observed output mismatches. The mixed workload used three synthetic seeds and 128-round chains. These are arithmetic microbenchmarks, not full RandomX engine or hash-rate results. Full-engine comparative GPU performance remains under development.
 
 ## Benchmark scope
 
