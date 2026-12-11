@@ -47,7 +47,7 @@ Offline CUDA arithmetic research on NVIDIA Tesla T4 recorded the following inter
 | Synthetic mixed FP64 arithmetic | -2.33% |
 | Mixed arithmetic vs alternate native-multiply variant | +99.53% |
 
-The isolated operation improved in all nine paired timing comparisons. Both experiments returned zero observed output mismatches. The mixed workload used three synthetic seeds and 128-round chains. These are arithmetic microbenchmarks, not full RandomX engine or hash-rate results. Full-engine comparative GPU performance remains under development.
+The isolated operation improved in all nine paired timing comparisons. Both experiments returned zero observed output mismatches. The mixed workload used three synthetic seeds and 128-round chains. These are arithmetic microbenchmarks, not full RandomX engine or hash-rate results. Full-engine comparative GPU performance remains under development. A subsequent matched three-seed T4 experiment improved the previous GENESIS mixed-arithmetic candidate by an average of 1.35%, winning all 27 paired comparisons against that candidate, while reducing its compiler-reported register count from 28 to 25. The updated candidate remained 1.19% below the FMA reference (mean seed-relative throughput); all 1,572,864 final-output comparisons matched. This is a synthetic arithmetic result, not a full-engine speedup.
 
 ## Benchmark scope
 
