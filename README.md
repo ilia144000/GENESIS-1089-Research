@@ -21,7 +21,7 @@ GENESIS 1089 is an independent research and development initiative focused on co
 | Mathematical methods | Exact arithmetic, algorithmic transformations, and reference validation |
 | Performance engineering | Throughput, memory consumption, and energy efficiency |
 
-Experimental prototypes and host-side correctness models have been developed. GPU-native execution and comparative performance validation remain active research tracks.
+Experimental prototypes and host-side correctness models have been developed. Native GPU prototypes have been measured in preliminary matched offline benchmarks; broader competitive validation remains an active research track.
 
 ## GPU research infrastructure
 
@@ -39,6 +39,7 @@ Comparisons will use matched hardware, inputs, software settings, and numerical 
 ## Public documentation
 
 - [Benchmark summary](BENCHMARKS.md)
+- [Research history through R47](RESEARCH_HISTORY.md)
 - [Research overview](RESEARCH.md)
 - [Research roadmap](ROADMAP.md)
 - [GPU infrastructure requirements](GPU_REQUIREMENTS.md)
