@@ -47,7 +47,17 @@ Offline CUDA arithmetic research on NVIDIA Tesla T4 recorded the following inter
 | Synthetic mixed FP64 arithmetic | -2.33% |
 | Mixed arithmetic vs alternate native-multiply variant | +99.53% |
 
-The isolated operation improved in all nine paired timing comparisons. Both experiments returned zero observed output mismatches. The mixed workload used three synthetic seeds and 128-round chains. These are arithmetic microbenchmarks, not full RandomX engine or hash-rate results. Full-engine comparative GPU performance remains under development. A subsequent matched three-seed T4 experiment improved the previous GENESIS mixed-arithmetic candidate by an average of 1.35%, winning all 27 paired comparisons against that candidate, while reducing its compiler-reported register count from 28 to 25. The updated candidate remained 1.19% below the FMA reference (mean seed-relative throughput); all 1,572,864 final-output comparisons matched. This is a synthetic arithmetic result, not a full-engine speedup.
+The isolated operation improved in all nine paired timing comparisons. Both experiments returned zero observed output mismatches. The mixed workload used three synthetic seeds and 128-round chains. These are arithmetic microbenchmarks, not full RandomX engine or hash-rate results. At that earlier stage, full-engine comparative GPU performance remained under development. A subsequent matched three-seed T4 experiment improved the previous GENESIS mixed-arithmetic candidate by an average of 1.35%, winning all 27 paired comparisons against that candidate, while reducing its compiler-reported register count from 28 to 25. The updated candidate remained 1.19% below the FMA reference (mean seed-relative throughput); all 1,572,864 final-output comparisons matched. This is a synthetic arithmetic result, not a full-engine speedup.
+
+## Full-workload RandomX CUDA — preliminary matched screening (2026-12-14)
+
+NVIDIA Tesla T4, CUDA 13.0, bundled SChernykh RandomX CUDA stock (not XMRig CUDA), synthetic offline workload. R42 recorded 600.904 H/s versus 578.321 H/s stock (**+3.905%**). The four-arm comparison checked 20,480 GPU hashes and 3,072 CPU-reference hashes with zero observed mismatches. A separate session repeated the R42 gain at +3.878% (586.200 versus 564.316 H/s). This is a preliminary configuration-specific screening result, not independent commercial validation. The R42 gain directly over R32 in the four-arm comparison was +0.313%.
+
+## Additional Equihash GPU screening
+
+A recovered internal dual-GPU benchmark recorded 38.518 to 44.601 Sol/s (**+15.793%**) with matching proof sets on eight measured inputs. This is a separate configuration-specific stock/candidate comparison, not cumulative with the previously published +4.99% result. The owner-reported +45.24% historical figure remains pending source verification and is not a validated benchmark.
+
+The [public research history](RESEARCH_HISTORY.md) records the recovered experimental sequence through R47, including unsuccessful and offline-only phases. R43–R47 do not establish a new throughput record above R42.
 
 ## Benchmark scope
 
