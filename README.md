@@ -2,7 +2,23 @@
 
 **RANNTA | Independent High-Performance Computing Research**
 
-GENESIS 1089 is an independent research and development initiative focused on computational efficiency, mathematical algorithm design, and architecture-aware optimization across CPU and GPU platforms.
+GENESIS 1089 is an independent research and development initiative focused on computational efficiency, mathematical algorithm design, and architecture-aware optimization across CPU, GPU and ASIC platforms.
+
+## Latest milestone — Bitcoin ASIC B26
+
+**Research phase completed · December 2026**
+
+| Competitive result vs Makomk | GENESIS B26 |
+|---|---:|
+| Estimated equal-lane throughput | **+79.57%** |
+| Estimated throughput per synthesized cell area | **+102.25%** |
+| Modeled energy per hash | **20.03% lower** |
+| Synthesized cell area per lane | **11.21% lower** |
+| Estimated aggregate throughput | **1.533 GH/s** |
+
+Matched 45 nm post-synthesis, pre-placement estimates; not measured silicon or a comparison against a modern commercial ASIC. Energy estimated at 100 MHz.
+
+**[Read the complete public Bitcoin ASIC B26 results](GENESIS_ASIC_B26_FINAL_REPORT.md)** — performance comparisons and validation status only. Proprietary implementation remains confidential. Open for paid technical evaluation, licensing and industrial partnerships.
 
 ## Research areas
 
@@ -18,6 +34,7 @@ GENESIS 1089 is an independent research and development initiative focused on co
 | --- | --- |
 | CPU | SIMD acceleration and computational efficiency |
 | GPU | CUDA kernels, numerical precision, and parallel execution |
+| ASIC | Bitcoin SHA-256d performance and hardware efficiency |
 | Mathematical methods | Exact arithmetic, algorithmic transformations, and reference validation |
 | Performance engineering | Throughput, memory consumption, and energy efficiency |
 
@@ -38,6 +55,7 @@ Comparisons will use matched hardware, inputs, software settings, and numerical 
 
 ## Public documentation
 
+- [Bitcoin ASIC B26 final results](GENESIS_ASIC_B26_FINAL_REPORT.md)
 - [Benchmark summary](BENCHMARKS.md)
 - [Research history through R47](RESEARCH_HISTORY.md)
 - [Research overview](RESEARCH.md)
