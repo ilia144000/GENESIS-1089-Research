@@ -4,21 +4,23 @@
 
 GENESIS 1089 is an independent research and development initiative focused on computational efficiency, mathematical algorithm design, and architecture-aware optimization across CPU, GPU and ASIC platforms.
 
-## Latest milestone — Bitcoin ASIC B26
+## Latest milestone — Bitcoin ASIC B27
 
-**Research phase completed · December 2026**
+**Post-global-routing research completed · 15 December 2026**
 
-| Competitive result vs Makomk | GENESIS B26 |
+| Competitive result vs Makomk | GENESIS B27 |
 |---|---:|
-| Estimated equal-lane throughput | **+79.57%** |
-| Estimated throughput per synthesized cell area | **+102.25%** |
-| Modeled energy per hash | **20.03% lower** |
-| Synthesized cell area per lane | **11.21% lower** |
-| Estimated aggregate throughput | **1.533 GH/s** |
+| Estimated equal-lane throughput | **+9.34%** |
+| Estimated computational density (layout and cell area) | **+23.24%** |
+| Layout area per computational lane | **11.28% lower** |
+| Estimated aggregate throughput (two lanes) | **953.124 MH/s** |
+| Setup and hold violations at test clock | **0** |
 
-Matched 45 nm post-synthesis, pre-placement estimates; not measured silicon or a comparison against a modern commercial ASIC. Energy estimated at 100 MHz.
+Both designs completed placement, CTS and global routing under matched 45 nm conditions. These are post-global-routing estimates, not detailed-routing signoff or measured silicon. Matched-activity energy is not yet evaluated at B27.
 
-**[Read the complete public Bitcoin ASIC B26 results](GENESIS_ASIC_B26_FINAL_REPORT.md)** — performance comparisons and validation status only. Proprietary implementation remains confidential. Open for paid technical evaluation, licensing and industrial partnerships.
+**[Read the latest B27 physical-design-stage results](GENESIS_ASIC_B27_GRT_REPORT.md)** · [Historical B26 pre-placement results](GENESIS_ASIC_B26_FINAL_REPORT.md)
+
+Proprietary implementation remains confidential. Open for paid technical evaluation, licensing and industrial partnerships.
 
 ## Research areas
 
@@ -55,7 +57,8 @@ Comparisons will use matched hardware, inputs, software settings, and numerical 
 
 ## Public documentation
 
-- [Bitcoin ASIC B26 final results](GENESIS_ASIC_B26_FINAL_REPORT.md)
+- [Bitcoin ASIC B27 post-global-routing results](GENESIS_ASIC_B27_GRT_REPORT.md)
+- [Bitcoin ASIC B26 historical pre-placement results](GENESIS_ASIC_B26_FINAL_REPORT.md)
 - [Benchmark summary](BENCHMARKS.md)
 - [Research history through R47](RESEARCH_HISTORY.md)
 - [Research overview](RESEARCH.md)
