@@ -59,6 +59,20 @@ A recovered internal dual-GPU benchmark recorded 38.518 to 44.601 Sol/s (**+15.7
 
 The [public research history](RESEARCH_HISTORY.md) records the recovered experimental sequence through R47, including unsuccessful and offline-only phases. R43–R47 do not establish a new throughput record above R42.
 
+## Bitcoin SHA-256d — ASIC physical-design research (B27, 2026-12-15)
+
+Matched Nangate45 post-global-routing evaluation against the historical Makomk reference.
+
+| Metric | Makomk (two-lane equivalent) | GENESIS | Change |
+|---|---:|---:|---:|
+| Estimated throughput | 871.716 MH/s | 953.124 MH/s | +9.34% |
+| Estimated throughput per layout area | 255.23 MH/s/mm² | 314.54 MH/s/mm² | +23.24% |
+| Layout area per lane | 1.707730 mm² | 1.515105 mm² | −11.28% |
+
+Both completed placement, CTS and global routing with zero setup and hold violations at the test clock. The reference is normalized from a single-lane result. These are estimated physical-design-stage metrics, not detailed-routing signoff or measured hardware. Energy comparison at matched activity has not been completed.
+
+[Latest B27 results](GENESIS_ASIC_B27_GRT_REPORT.md) · [Historical B26 pre-placement results](GENESIS_ASIC_B26_FINAL_REPORT.md)
+
 ## Benchmark scope
 
 These selected internal results describe the tested configurations only. Different prototypes, workloads, hardware, memory modes, and software settings are not directly interchangeable. No industrial ASIC performance or measured energy-efficiency claim is made here.
