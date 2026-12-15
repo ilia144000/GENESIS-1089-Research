@@ -4,6 +4,8 @@
 
 **Research phase completed | Commercial evaluation and IP licensing**
 
+> **Historical result — updated 15 December 2026:** This report records B26 pre-placement estimates. The same GENESIS architecture has since completed placement, CTS and global routing in B27. For the latest competitive figures (+9.34% estimated throughput, +23.24% density, −11.28% layout area per lane), see the [B27 report](GENESIS_ASIC_B27_GRT_REPORT.md). Matched-activity energy at B27 has not been evaluated.
+
 ## Competitive performance
 
 GENESIS 1089 B26 delivers **79.57% higher estimated equal-lane throughput, 102.25% higher estimated computational density, and up to 20.03% lower modeled energy per hash** against the historical open-source Makomk Bitcoin mining core under matched Nangate45 synthesis and timing conditions.
@@ -64,7 +66,7 @@ B26 is the preferred interface-performance research candidate. B25 remains the f
 
 ## Benchmark scope
 
-Results are owner-reported, post-synthesis pre-placement estimates in the same 45 nm standard-cell technology, under the same timing constraints. Ideal clocks and no extracted post-route interconnect parasitics were used. Power is modeled at 100 MHz under assumed activity, not measured at the estimated maximum clock. The workload is a matched constrained SHA-256d full-digest benchmark; unrestricted job workloads and complete mining-system performance are not established. The reference is a historical FPGA-origin design adapted for standard-cell synthesis, not a contemporary commercial ASIC. Independent reproduction, B26 physical design, silicon fabrication and measured hardware performance remain future milestones.
+Results are owner-reported, post-synthesis pre-placement estimates in the same 45 nm standard-cell technology, under the same timing constraints. Ideal clocks and no extracted post-route interconnect parasitics were used. Power is modeled at 100 MHz under assumed activity, not measured at the estimated maximum clock. The workload is a matched constrained SHA-256d full-digest benchmark; unrestricted job workloads and complete mining-system performance are not established. The reference is a historical FPGA-origin design adapted for standard-cell synthesis, not a contemporary commercial ASIC. At this historical B26 stage, physical design was outstanding; B27 now covers placement, CTS and global routing. Independent reproduction, detailed routing, signoff, fabrication and measured silicon performance remain future milestones.
 
 Reference: [Makomk upstream benchmark, pinned revision](https://github.com/progranism/Open-Source-FPGA-Bitcoin-Miner/tree/fd76bc932ae04be2b27be769871105c4678af9dc/projects/LX150_makomk_speed_Test). GPU reference: [ccminer](https://github.com/tpruvot/ccminer).
 
